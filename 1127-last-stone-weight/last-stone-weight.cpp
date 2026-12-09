@@ -1,10 +1,10 @@
 class Solution {
 public:
     int lastStoneWeight(vector<int>& stones) {
-        priority_queue<int> rock;
+        priority_queue<int> rock(stones.begin(), stones.end());
         int y,x;
 
-        for(int x: stones) rock.push(x);
+        // for(int x: stones) rock.push(x);
 
         while(rock.size()>1){
             y = rock.top();
